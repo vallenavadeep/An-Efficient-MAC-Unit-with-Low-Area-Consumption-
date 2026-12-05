@@ -33,9 +33,7 @@ Shows the squaring operation of different input values and their corresponding a
 
 Displays the input values, squared results, control signals, and accumulated output through waveform analysis.
 
-<img src="(mac_vedic_square_simulation_wave.jpg" width="750">
-
----
+<img src="mac_vedic_square_simulation_wave.jpg" width="750">---
 
 ## 03. WALLACE TREE MAC
 
@@ -49,9 +47,7 @@ Presents the multiplication and accumulation results of the Wallace Tree-based M
 
 Illustrates the input signals, control signals, and corresponding 32-bit MAC output during functional verification.
 
-<img src="(mac_wall_simulation_wave.jpg" width="750">
-
----
+<img src="mac_wall_simulation_wave.jpg" width="750">---
 
 ## Simulation Tools
 
