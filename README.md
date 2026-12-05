@@ -153,28 +153,3 @@ The results demonstrate the impact of multiplier architecture selection on hardw
 This project provided practical experience in RTL design, arithmetic circuit implementation, functional verification, ASIC synthesis, and physical design using industry-standard Cadence tools.
 
 ---
-
-## 13. Skills Gained
-
-- RTL Design using Verilog HDL
-- Digital Arithmetic Circuit Design
-- Multiplier Architecture Design
-- Functional Verification
-- ASIC Synthesis
-- Timing Analysis
-- Physical Design and Layout Analysis
-- Hardware Area Optimization
-
----
-
-## 14. Author
-
-**Valle Navadeep**
-
-Electronics and Communication Engineering
-
-Interested in VLSI Design, RTL Design, Digital Systems and ASIC Implementation.
-
----
-
-**Project Domain:** VLSI Design | Digital System Design | ASIC Design | Verilog HDL
