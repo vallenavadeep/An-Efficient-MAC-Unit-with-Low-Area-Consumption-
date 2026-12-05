@@ -17,7 +17,7 @@ Displays the simulation results for different input combinations, showing the mu
 
 The waveform illustrates the input signals (A, B), clock, reset, enable, and 32-bit MAC output during simulation.
 
-![Vedic MAC Waveform](mac_vedic_simulation_wave.jpg)
+<img src="mac_vedic_simulation_wave.jpg" width="750">
 
 ---
 
@@ -26,14 +26,14 @@ The waveform illustrates the input signals (A, B), clock, reset, enable, and 32-
 ### Terminal Simulation Output
 
 Shows the squaring operation of different input values and their corresponding accumulated MAC outputs.
+<img src="mac_vedic_square_output.jpg" width="750">
 
-![Vedic Square MAC Output](mac_vedic_square_output.jpg)
 
 ### GTKWave Simulation
 
 Displays the input values, squared results, control signals, and accumulated output through waveform analysis.
 
-![Vedic Square MAC Waveform](mac_vedic_square_simulation_wave.jpg)
+<img src="(mac_vedic_square_simulation_wave.jpg" width="750">
 
 ---
 
@@ -43,13 +43,13 @@ Displays the input values, squared results, control signals, and accumulated out
 
 Presents the multiplication and accumulation results of the Wallace Tree-based MAC architecture for different input combinations.
 
-![Wallace Tree MAC Output](mac_wall_output.jpg)
+<img src="mac_wall_output.jpg" width="750">
 
 ### GTKWave Simulation
 
 Illustrates the input signals, control signals, and corresponding 32-bit MAC output during functional verification.
 
-![Wallace Tree MAC Waveform](mac_wall_simulation_wave.jpg)
+<img src="(mac_wall_simulation_wave.jpg" width="750">
 
 ---
 
