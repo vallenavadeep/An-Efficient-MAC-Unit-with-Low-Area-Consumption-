@@ -108,4 +108,73 @@ The three MAC architectures were synthesized using Cadence Genus with a 45nm CMO
 - Vedic Square MAC achieves the lowest cell area.
 - Vedic MAC demonstrates lower area consumption than Wallace Tree MAC.
 - Vedic Square MAC achieves approximately **50.47% area reduction** compared with Vedic MAC.
-- Vedic Square MAC achieves approximately **54.18%
+- Vedic Square MAC achieves approximately **54.18% area reduction** compared with Wallace Tree MAC.
+
+### Detailed Synthesis Reports
+
+- [Vedic MAC Reports](Synthesis_Reports/Vedic_MAC/README.md)
+- [Vedic Square MAC Reports](Synthesis_Reports/Vedic_Square_MAC/README.md)
+- [Wallace Tree MAC Reports](Synthesis_Reports/Wallace_Tree_MAC/README.md)
+
+---
+
+## 10. Tools and Technologies
+
+| Tool / Technology | Application |
+|---|---|
+| Verilog HDL | RTL Design |
+| Icarus Verilog | Functional Simulation |
+| GTKWave | Waveform Analysis |
+| Cadence Genus | RTL Synthesis |
+| Cadence Innovus | Physical Design |
+| 45nm CMOS | Technology Library |
+
+---
+
+## 11. Project Objectives
+
+- Design efficient MAC architectures.
+- Explore different multiplier architectures.
+- Optimize hardware area consumption.
+- Verify functional correctness through simulation.
+- Perform ASIC synthesis and physical implementation.
+- Compare hardware implementation results.
+
+---
+
+## 12. Project Conclusion
+
+Three different Multiply-Accumulate architectures were successfully designed, implemented and evaluated using Verilog HDL.
+
+Based on the synthesis area reports, the Vedic Square MAC achieved the lowest cell area of **1250.352**, compared with 2524.302 for Vedic MAC and 2728.476 for Wallace Tree MAC.
+
+The results demonstrate the impact of multiplier architecture selection on hardware area consumption.
+
+This project provided practical experience in RTL design, arithmetic circuit implementation, functional verification, ASIC synthesis, and physical design using industry-standard Cadence tools.
+
+---
+
+## 13. Skills Gained
+
+- RTL Design using Verilog HDL
+- Digital Arithmetic Circuit Design
+- Multiplier Architecture Design
+- Functional Verification
+- ASIC Synthesis
+- Timing Analysis
+- Physical Design and Layout Analysis
+- Hardware Area Optimization
+
+---
+
+## 14. Author
+
+**Valle Navadeep**
+
+Electronics and Communication Engineering
+
+Interested in VLSI Design, RTL Design, Digital Systems and ASIC Implementation.
+
+---
+
+**Project Domain:** VLSI Design | Digital System Design | ASIC Design | Verilog HDL
