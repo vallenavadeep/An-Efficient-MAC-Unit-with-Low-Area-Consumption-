@@ -4,7 +4,7 @@ This section showcases the RTL schematics and final physical layouts of three MA
 
 
 
-## 1. Vedic MAC Architecture
+## 1. Vedic MAC 
 
 **RTL Schematic**
 
@@ -16,7 +16,7 @@ Physical implementation showing standard-cell placement and routing connections.
 
 
 
-## 02. Vedic Square MAC Architecture
+## 02. Vedic Square MAC 
 
 **RTL Schematic**
 
@@ -28,7 +28,7 @@ Final physical implementation showing cell placement and routing.
 
 
 
-## 03. Wallace Tree MAC Architecture
+## 03. Wallace Tree MAC 
 
 **RTL Schematic**
 
