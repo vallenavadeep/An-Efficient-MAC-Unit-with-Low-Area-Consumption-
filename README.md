@@ -16,6 +16,8 @@ The proposed work explores three multiplier architectures: Vedic MAC, Vedic Squa
 - **Vedic Square MAC:** Vedic Square multiplier-based MAC architecture.
 - **Wallace Tree MAC:** Wallace Tree multiplier-based MAC architecture.
 
+---
+
 ## 3. Key Highlights
 
 - Designed three different MAC architectures using Verilog HDL.
@@ -28,17 +30,23 @@ The proposed work explores three multiplier architectures: Vedic MAC, Vedic Squa
 
 ---
 
-## 4. Project Documentation
+## 4. Architecture Diagrams
 
-| No. | Documentation | Access |
-|---|---|---|
-| 01 | Architecture Diagrams | [View Architecture](Architecture/README.md) |
-| 02 | RTL Schematics & Final Layouts | [View Physical Design](Physical_Design/README.md) |
-| 03 | Simulation Outputs & Waveforms | [View Simulation Results](Simulation_Results/README.md) |
+The block diagrams illustrate the architecture and data flow of the proposed MAC designs.
+
+**[View Architecture Diagrams](Architecture/README.md)**
 
 ---
 
-## 5. Design Specifications
+## 5. RTL Schematics & Final Physical Layouts
+
+This section covers the RTL schematics and final physical layouts of all three MAC architectures, implemented using Cadence tools.
+
+**[View RTL Schematics & Final Layouts](Physical_Design/README.md)**
+
+---
+
+## 6. Design Specifications
 
 | Parameter | Specification |
 |---|---|
@@ -56,7 +64,7 @@ The proposed work explores three multiplier architectures: Vedic MAC, Vedic Squa
 
 ---
 
-## 6. RTL Design and Verification
+## 7. RTL Design and Verification
 
 All three MAC architectures were implemented using Verilog HDL.
 
@@ -70,7 +78,20 @@ The functional behavior of the architectures was verified using simulation testb
 
 ---
 
-## 7. Synthesis Area Comparison
+## 8. Simulation Outputs & Waveforms
+
+Functional verification was performed using Icarus Verilog, and simulation waveforms were analyzed using GTKWave.
+
+The simulation documentation includes:
+- Vedic MAC terminal output and waveform.
+- Vedic Square MAC terminal output and waveform.
+- Wallace Tree MAC terminal output and waveform.
+
+**[View Simulation Outputs & Waveforms](Simulation_Results/README.md)**
+
+---
+
+## 9. Synthesis Area Comparison
 
 The three MAC architectures were synthesized using Cadence Genus with a 45nm CMOS technology library.
 
@@ -87,67 +108,4 @@ The three MAC architectures were synthesized using Cadence Genus with a 45nm CMO
 - Vedic Square MAC achieves the lowest cell area.
 - Vedic MAC demonstrates lower area consumption than Wallace Tree MAC.
 - Vedic Square MAC achieves approximately **50.47% area reduction** compared with Vedic MAC.
-- Vedic Square MAC achieves approximately **54.18% area reduction** compared with Wallace Tree MAC.
-
----
-
-## 8. Tools and Technologies
-
-| Tool / Technology | Application |
-|---|---|
-| Verilog HDL | RTL Design |
-| Icarus Verilog | Functional Simulation |
-| GTKWave | Waveform Analysis |
-| Cadence Genus | RTL Synthesis |
-| Cadence Innovus | Physical Design |
-| 45nm CMOS | Technology Library |
-
----
-
-## 9. Project Objectives
-
-- Design efficient MAC architectures.
-- Explore different multiplier architectures.
-- Optimize hardware area consumption.
-- Verify functional correctness through simulation.
-- Perform ASIC synthesis and physical implementation.
-- Compare hardware implementation results.
-
----
-
-## 10. Project Conclusion
-
-Three different Multiply-Accumulate architectures were successfully designed, implemented and evaluated using Verilog HDL.
-
-Based on the synthesis area reports, the Vedic Square MAC achieved the lowest cell area of **1250.352**, compared with 2524.302 for Vedic MAC and 2728.476 for Wallace Tree MAC.
-
-The results demonstrate the impact of multiplier architecture selection on hardware area consumption.
-
-This project provided practical experience in RTL design, arithmetic circuit implementation, functional verification, ASIC synthesis, and physical design using industry-standard Cadence tools.
-
----
-
-## 11. Skills Gained
-
-- RTL Design using Verilog HDL
-- Digital Arithmetic Circuit Design
-- Multiplier Architecture Design
-- Functional Verification
-- ASIC Synthesis
-- Timing Analysis
-- Physical Design and Layout Analysis
-- Hardware Area Optimization
-
----
-
-## 12. Author
-
-**Valle Navadeep**
-
-Electronics and Communication Engineering
-
-Interested in VLSI Design, RTL Design, Digital Systems and ASIC Implementation.
-
----
-
-**Project Domain:** VLSI Design | Digital System Design | ASIC Design | Verilog HDL
+- Vedic Square MAC achieves approximately **54.18%
