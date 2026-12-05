@@ -7,7 +7,15 @@ Design and implementation of three different Multiply-Accumulate (MAC) architect
 - Vedic MAC
 - Vedic Square MAC
 - Wallace Tree MAC
+## Key Highlights
 
+- Designed three different MAC architectures using Verilog HDL.
+- Implemented Vedic, Vedic Square and Wallace Tree multipliers.
+- Integrated multiplier, adder and accumulator units.
+- Performed RTL simulation and functional verification.
+- Synthesized designs using Cadence Genus.
+- Evaluated physical implementation using Cadence Innovus.
+- Compared hardware area across three architectures.
 ## Project Documentation
 
 ### 1. Architecture Diagrams
