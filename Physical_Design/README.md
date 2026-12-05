@@ -1,40 +1,27 @@
- **Physical Design & Layout Implementation**
+## 01. VEDIC MAC
 
-This section showcases the RTL schematics and final physical layouts of three MAC architectures, implemented and synthesized using Cadence Genus with 45nm CMOS technology.
+### RTL Schematic
+![Vedic MAC Schematic](mac_vedic_sch.png)
 
+### Final Physical Layout
+![Vedic MAC Layout](mac_vedic_final_layout.png)
 
+---
 
-## 1. Vedic MAC 
+## 02. VEDIC SQUARE MAC
 
-**RTL Schematic**
+### RTL Schematic
+![Vedic Square MAC Schematic](mac_vedic_square_sch.png)
 
-Internal RTL structure illustrating the logic components and signal interconnections.
+### Final Physical Layout
+![Vedic Square MAC Layout](mac_vedic_square_final_layout.png)
 
-**Final Physical Layout**
+---
 
-Physical implementation showing standard-cell placement and routing connections.
+## 03. WALLACE TREE MAC
 
+### RTL Schematic
+![Wallace Tree MAC Schematic](mac_wall_sch.png)
 
-
-## 02. Vedic Square MAC 
-
-**RTL Schematic**
-
-Hardware structure representing the Vedic Square multiplier-based MAC design.
-
-**Final Physical Layout**
-
-Final physical implementation showing cell placement and routing.
-
-
-
-## 03. Wallace Tree MAC 
-
-**RTL Schematic**
-
-RTL representation illustrating the internal logic and interconnections of the Wallace Tree MAC.
-
-**Final Physical Layout**
-
-Physical layout showing the implementation of the Wallace Tree MAC architecture.
-
+### Final Physical Layout
+![Wallace Tree MAC Layout](mac_wall_final_layout.png)
