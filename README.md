@@ -110,13 +110,7 @@ The three MAC architectures were synthesized using Cadence Genus with a 45nm CMO
 - Vedic Square MAC achieves approximately **50.47% area reduction** compared with Vedic MAC.
 - Vedic Square MAC achieves approximately **54.18% area reduction** compared with Wallace Tree MAC.
 
-### Detailed Synthesis Reports
 
-- [Vedic MAC Reports](Synthesis_Reports/Vedic_MAC/README.md)
-- [Vedic Square MAC Reports](Synthesis_Reports/Vedic_Square_MAC/README.md)
-- [Wallace Tree MAC Reports](Synthesis_Reports/Wallace_Tree_MAC/README.md)
-
----
 
 ## 10. Tools and Technologies
 
