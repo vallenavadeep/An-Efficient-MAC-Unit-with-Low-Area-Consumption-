@@ -1,49 +1,66 @@
 # Simulation Results – MAC Architectures
 
-This section presents the functional simulation results of the three designed Multiply-Accumulate (MAC) architectures using Verilog HDL.
+This section presents the functional verification results of three different Multiply-Accumulate (MAC) architectures using Verilog HDL and Icarus Verilog simulation.
 
-The simulations are performed to verify the multiplication and accumulation operations and validate the functional correctness of each architecture.
-
----
-
-## 01. Vedic MAC
-
-### Simulation Waveform
-
-Displays the simulation waveform of the Vedic MAC architecture, illustrating input signals, multiplication results, accumulation operations, and output responses.
+The simulation results include terminal outputs and GTKWave waveforms to verify multiplication and accumulation operations.
 
 ---
 
-## 02. Vedic Square MAC
+## 01. VEDIC MAC
 
-### Simulation Waveform
+### Terminal Simulation Output
 
-Shows the functional simulation results of the Vedic Square MAC architecture, demonstrating the multiplication and accumulation behavior.
+Displays the simulation results for different input combinations, showing the multiplication and accumulated MAC output.
+
+![Vedic MAC Output](mac_vedic_output.jpg)
+
+### GTKWave Simulation
+
+The waveform illustrates the input signals (A, B), clock, reset, enable, and 32-bit MAC output during simulation.
+
+![Vedic MAC Waveform](mac_vedic_simulation_wave.jpg)
 
 ---
 
-## 03. Wallace Tree MAC
+## 02. VEDIC SQUARE MAC
 
-### Simulation Waveform
+### Terminal Simulation Output
 
-Illustrates the simulation behavior of the Wallace Tree MAC architecture and verifies its multiplication and accumulation functionality.
+Shows the squaring operation of different input values and their corresponding accumulated MAC outputs.
+
+![Vedic Square MAC Output](mac_vedic_square_output.jpg)
+
+### GTKWave Simulation
+
+Displays the input values, squared results, control signals, and accumulated output through waveform analysis.
+
+![Vedic Square MAC Waveform](mac_vedic_square_simulation_wave.jpg)
 
 ---
 
-## Verification Parameters
+## 03. WALLACE TREE MAC
 
-- Input data verification
-- Multiplication result verification
-- Accumulation functionality
-- Output signal verification
-- Functional correctness
+### Terminal Simulation Output
 
-## Tools & Technologies
+Presents the multiplication and accumulation results of the Wallace Tree-based MAC architecture for different input combinations.
+
+![Wallace Tree MAC Output](mac_wall_output.jpg)
+
+### GTKWave Simulation
+
+Illustrates the input signals, control signals, and corresponding 32-bit MAC output during functional verification.
+
+![Wallace Tree MAC Waveform](mac_wall_simulation_wave.jpg)
+
+---
+
+## Simulation Tools
 
 - Verilog HDL
-- RTL Simulation
-- Cadence / Verilog Simulation Environment
+- Icarus Verilog
+- GTKWave
+- RTL Functional Verification
 
-## Objective
+## Verification Summary
 
-To verify the functional correctness of all three MAC architectures before proceeding with synthesis and physical implementation.
+All three architectures were simulated using different input combinations to examine their multiplication and accumulation functionality. The terminal outputs and timing waveforms provide evidence of the functional behavior of each implementation.
