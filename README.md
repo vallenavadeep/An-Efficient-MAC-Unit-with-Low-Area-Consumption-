@@ -28,3 +28,22 @@ Design and implementation of three different Multiply-Accumulate (MAC) architect
 - Compare different multiplier architectures.
 - Analyze hardware area consumption.
 - Evaluate synthesis and physical implementation results.
+
+- ## Synthesis Area Comparison
+
+The three MAC architectures were synthesized using Cadence Genus with a 45nm CMOS technology library.
+
+| Parameters | Vedic MAC | Wallace Tree MAC | Vedic Square MAC |
+|---|---:|---:|---:|
+| Cell Count | 1107 | 1257 | 454 |
+| Cell Area | 2524.302 | 2728.476 | 1250.352 |
+| Total Area | 2524.302 | 2728.476 | 1250.352 |
+
+### Key Findings
+
+- Vedic Square MAC achieves the lowest cell area.
+- Vedic MAC demonstrates lower area consumption than Wallace Tree MAC.
+- Vedic Square MAC achieves approximately 50.47% area reduction compared with Vedic MAC.
+- Vedic Square MAC achieves approximately 54.18% area reduction compared with Wallace Tree MAC.
+
+**Conclusion:** Among the three synthesized architectures, Vedic Square MAC demonstrates the lowest hardware area consumption.
