@@ -11,7 +11,7 @@ The simulation results include terminal outputs and GTKWave waveforms to verify 
 ### Terminal Simulation Output
 
 Displays the simulation results for different input combinations, showing the multiplication and accumulated MAC output.
-
+<img src="mac_vedic_output.jpg" width="750">
 ![Vedic MAC Output](mac_vedic_output.jpg)
 
 ### GTKWave Simulation
