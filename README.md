@@ -25,23 +25,16 @@ The proposed work explores three multiplier architectures: Vedic MAC, Vedic Squa
 - Synthesized designs using Cadence Genus.
 - Evaluated physical implementation using Cadence Innovus.
 - Compared hardware area across three architectures.
-- Analyzed RTL schematics and final physical layouts.
 
 ---
 
-## 4. Project Architecture
+## 4. Project Documentation
 
-The project explores three different multiplier-based MAC architectures to evaluate their hardware implementation characteristics.
-
-### Project Documentation
-
-**Architecture Diagrams**
-
-[View Architecture Diagrams](Architecture/README.md)
-
-**RTL Schematics and Final Physical Layouts**
-
-[View Physical Design Documentation](Physical_Design/README.md)
+| No. | Documentation | Access |
+|---|---|---|
+| 01 | Architecture Diagrams | [View Architecture](Architecture/README.md) |
+| 02 | RTL Schematics & Final Layouts | [View Physical Design](Physical_Design/README.md) |
+| 03 | Simulation Outputs & Waveforms | [View Simulation Results](Simulation_Results/README.md) |
 
 ---
 
@@ -75,48 +68,13 @@ The RTL implementation includes:
 
 The functional behavior of the architectures was verified using simulation testbenches.
 
-**[View Verilog Source Code](Verilog/README.md)**
-
-**[View Testbench Documentation](Testbench/README.md)**
-
 ---
 
-## 7. Simulation Results
-
-Functional verification was performed using Icarus Verilog, and simulation waveforms were analyzed using GTKWave.
-
-The simulation results include:
-- Vedic MAC terminal outputs and waveforms.
-- Vedic Square MAC terminal outputs and waveforms.
-- Wallace Tree MAC terminal outputs and waveforms.
-
-These results demonstrate the functional behavior of the multiplication and accumulation operations.
-
-**[View Simulation Results and Waveforms](Simulation_Results/README.md)**
-
----
-
-## 8. Physical Design Implementation
-
-The three MAC architectures were evaluated using Cadence Innovus.
-
-The physical design documentation includes:
-
-- RTL schematics of all three architectures.
-- Vedic MAC final physical layout.
-- Vedic Square MAC final physical layout.
-- Wallace Tree MAC final physical layout.
-- Cell placement and routing representations.
-
-**[View Physical Design and Final Layouts](Physical_Design/README.md)**
-
----
-
-## 9. Synthesis Area Comparison
+## 7. Synthesis Area Comparison
 
 The three MAC architectures were synthesized using Cadence Genus with a 45nm CMOS technology library.
 
-### Area Comparison Table
+### Area Comparison
 
 | Parameters | Vedic MAC | Wallace Tree MAC | Vedic Square MAC |
 |---|---:|---:|---:|
@@ -131,28 +89,9 @@ The three MAC architectures were synthesized using Cadence Genus with a 45nm CMO
 - Vedic Square MAC achieves approximately **50.47% area reduction** compared with Vedic MAC.
 - Vedic Square MAC achieves approximately **54.18% area reduction** compared with Wallace Tree MAC.
 
-### Synthesis Reports
-
-Detailed synthesis reports for each architecture:
-
-1. [Vedic MAC – Synthesis Reports](Synthesis_Reports/Vedic_MAC/README.md)
-2. [Vedic Square MAC – Synthesis Reports](Synthesis_Reports/Vedic_Square_MAC/README.md)
-3. [Wallace Tree MAC – Synthesis Reports](Synthesis_Reports/Wallace_Tree_MAC/README.md)
-
 ---
 
-## 10. Project Objectives
-
-- Design efficient MAC architectures.
-- Explore different multiplier architectures.
-- Optimize hardware area consumption.
-- Verify functional correctness through simulation.
-- Perform ASIC synthesis and physical implementation.
-- Compare hardware implementation results.
-
----
-
-## 11. Tools and Technologies
+## 8. Tools and Technologies
 
 | Tool / Technology | Application |
 |---|---|
@@ -165,7 +104,18 @@ Detailed synthesis reports for each architecture:
 
 ---
 
-## 12. Project Conclusion
+## 9. Project Objectives
+
+- Design efficient MAC architectures.
+- Explore different multiplier architectures.
+- Optimize hardware area consumption.
+- Verify functional correctness through simulation.
+- Perform ASIC synthesis and physical implementation.
+- Compare hardware implementation results.
+
+---
+
+## 10. Project Conclusion
 
 Three different Multiply-Accumulate architectures were successfully designed, implemented and evaluated using Verilog HDL.
 
@@ -176,3 +126,28 @@ The results demonstrate the impact of multiplier architecture selection on hardw
 This project provided practical experience in RTL design, arithmetic circuit implementation, functional verification, ASIC synthesis, and physical design using industry-standard Cadence tools.
 
 ---
+
+## 11. Skills Gained
+
+- RTL Design using Verilog HDL
+- Digital Arithmetic Circuit Design
+- Multiplier Architecture Design
+- Functional Verification
+- ASIC Synthesis
+- Timing Analysis
+- Physical Design and Layout Analysis
+- Hardware Area Optimization
+
+---
+
+## 12. Author
+
+**Valle Navadeep**
+
+Electronics and Communication Engineering
+
+Interested in VLSI Design, RTL Design, Digital Systems and ASIC Implementation.
+
+---
+
+**Project Domain:** VLSI Design | Digital System Design | ASIC Design | Verilog HDL
